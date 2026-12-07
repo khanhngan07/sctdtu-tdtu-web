@@ -145,27 +145,6 @@ ul {
 }
 
 /* =========================================================
-1. NAVBAR
-   ========================================================= */
-.navbar {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  width: 100%;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border-color);
-}
-
-.nav-wrapper {
-  height: 76px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 28px;
-}
-
-/* =========================================================
 1. NAVBAR & LOGO TDTU
    ========================================================= */
 .navbar {
@@ -232,18 +211,30 @@ ul {
   white-space: nowrap;
 }
 
-.brand-extra-logo,
-.navbar .brand img:not(.logo-circle img) {
+.brand-extra-logo {
   height: 50px;
-  width: auto;
   max-width: 150px;
   padding: 4px 10px;
   background: var(--white);
   border-radius: 9px;
-  object-fit: contain;
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   flex-shrink: 0;
   overflow: hidden;
+}
+
+.brand-extra-logo img,
+.navbar .brand img:not(.logo-circle img) {
+  height: 100%;
+  width: auto;
+  max-width: 130px;
+  object-fit: contain;
+  display: block;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
 }
 
 .nav-menu {
