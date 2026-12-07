@@ -745,7 +745,7 @@ ul {
   gap: 20px;
 }
 
-/* Hàng trên: 3 thẻ, mỗi thẻ chiếm 2 cột */
+/* Hàng trên: 3 thẻ */
 .dept-grid .dept-card:nth-child(1) {
   grid-column: 1 / span 2;
 }
@@ -756,7 +756,7 @@ ul {
   grid-column: 5 / span 2;
 }
 
-/* Hàng dưới: 2 thẻ nằm cân giữa (từ cột 2 đến hết cột 5, mỗi thẻ 2 cột) */
+/* Hàng dưới: 2 thẻ nằm chính giữa (từ cột 2 đến hết cột 5) */
 .dept-grid .dept-card:nth-child(4) {
   grid-column: 2 / span 2;
 }
