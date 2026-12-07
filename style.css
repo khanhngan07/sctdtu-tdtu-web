@@ -771,9 +771,10 @@ ul {
 }
 
 /* =========================================================
-7. CTA & FOOTER
+7. CTA & FOOTER (Full-width tới cuối trang)
    ========================================================= */
 .cta-banner {
+  width: 100%;
   background: var(--green-800);
   color: var(--white);
   padding: 46px 0;
@@ -796,6 +797,7 @@ ul {
 }
 
 .footer {
+  width: 100%;
   background: var(--green-900);
   color: rgba(255, 255, 255, 0.82);
   padding-top: 60px;
@@ -848,6 +850,7 @@ ul {
 }
 
 .footer-bottom {
+  width: 100%;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
   padding: 18px 0;
   font-size: 0.85rem;
