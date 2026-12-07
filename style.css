@@ -135,7 +135,7 @@ ul {
 }
 
 /* =========================================================
-   1. NAVBAR
+1. NAVBAR
    ========================================================= */
 .navbar {
   position: sticky;
@@ -154,9 +154,12 @@ ul {
 }
 
 .brand {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 12px;
+  padding: 6px 14px;
+  background-color: var(--green-800);
+  border-radius: 12px;
 }
 
 /* Logo của CLB SC TDTU */
@@ -173,7 +176,7 @@ ul {
   height: 48px;
   border-radius: 50%;
   background-color: #ffffff;
-  border: 2px solid var(--gold-500); /* Đổi từ var(--green-800) sang var(--gold-500) */
+  border: 2px solid var(--gold-500);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -189,32 +192,15 @@ ul {
   display: block;
 }
 
-.brand-text strong {
+.brand .brand-text strong {
   display: block;
   font-size: 1.05rem;
-  color: var(--green-900);
-}
-
-.brand-text small {
-  display: block;
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  padding: 6px 14px;
-  background-color: var(--green-800);    /* Khung nền xanh lá đậm */
-  border-radius: 12px;
-}
-
-.brand .brand-text strong {
   color: #ffffff;
 }
 
 .brand .brand-text small {
+  display: block;
+  font-size: 0.75rem;
   color: rgba(255, 255, 255, 0.85);
 }
 
@@ -224,7 +210,7 @@ ul {
   height: 46px;
   border-radius: 50%;
   background-color: #ffffff;
-  border: 2px solid #d9a036; /* Viền vàng nhẹ nổi bật trên nền xanh */
+  border: 2px solid #d9a036;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -279,7 +265,7 @@ ul {
 }
 
 /* =========================================================
-   2. HERO & COUNTDOWN
+2. HERO & COUNTDOWN
    ========================================================= */
 .hero {
   position: relative;
@@ -451,7 +437,7 @@ ul {
 }
 
 /* =========================================================
-   3. ABOUT & STATS
+3. ABOUT & STATS
    ========================================================= */
 .about-grid {
   display: grid;
@@ -542,7 +528,7 @@ ul {
 }
 
 /* =========================================================
-   4. TIMELINE
+4. TIMELINE
    ========================================================= */
 .timeline {
   position: relative;
@@ -618,7 +604,7 @@ ul {
 }
 
 /* =========================================================
-   5. ACTIVITIES & FILTER
+5. ACTIVITIES & FILTER
    ========================================================= */
 .filter-bar {
   display: flex;
@@ -737,7 +723,7 @@ ul {
 }
 
 /* =========================================================
-   6. DEPARTMENTS
+6. DEPARTMENTS
    ========================================================= */
 .dept-grid {
   display: flex;
@@ -779,9 +765,8 @@ ul {
   color: var(--text-muted);
 }
 
-
 /* =========================================================
-   7. CTA & FOOTER
+7. CTA & FOOTER
    ========================================================= */
 .cta-banner {
   background: var(--green-800);
