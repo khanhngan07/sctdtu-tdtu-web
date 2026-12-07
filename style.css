@@ -237,12 +237,13 @@ ul {
   height: 50px;
   width: auto;
   max-width: 150px;
-  padding: 3px 8px;
+  padding: 4px 10px;
   background: var(--white);
   border-radius: 9px;
   object-fit: contain;
   display: block;
   flex-shrink: 0;
+  overflow: hidden;
 }
 
 .nav-menu {
