@@ -745,15 +745,25 @@ ul {
   gap: 20px;
 }
 
-/* 3 thẻ đầu mỗi thẻ chiếm 2 cột -> 3 thẻ trên 1 hàng */
-.dept-grid .dept-card:nth-child(-n+3) {
-  grid-column: span 2;
+/* Hàng trên: 3 thẻ, mỗi thẻ chiếm 2 cột */
+.dept-grid .dept-card:nth-child(1) {
+  grid-column: 1 / span 2;
+}
+.dept-grid .dept-card:nth-child(2) {
+  grid-column: 3 / span 2;
+}
+.dept-grid .dept-card:nth-child(3) {
+  grid-column: 5 / span 2;
 }
 
-/* 2 thẻ sau mỗi thẻ chiếm 3 cột -> 2 thẻ dưới chia đều 100% chiều ngang */
-.dept-grid .dept-card:nth-child(n+4) {
-  grid-column: span 3;
+/* Hàng dưới: 2 thẻ nằm cân giữa (từ cột 2 đến hết cột 5, mỗi thẻ 2 cột) */
+.dept-grid .dept-card:nth-child(4) {
+  grid-column: 2 / span 2;
 }
+.dept-grid .dept-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
 .dept-card {
   background: var(--white);
   border: 1px solid var(--border-color);
