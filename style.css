@@ -741,10 +741,19 @@ ul {
    ========================================================= */
 .dept-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 20px;
 }
 
+/* 3 thẻ đầu mỗi thẻ chiếm 2 cột -> 3 thẻ trên 1 hàng */
+.dept-grid .dept-card:nth-child(-n+3) {
+  grid-column: span 2;
+}
+
+/* 2 thẻ sau mỗi thẻ chiếm 3 cột -> 2 thẻ dưới chia đều 100% chiều ngang */
+.dept-grid .dept-card:nth-child(n+4) {
+  grid-column: span 3;
+}
 .dept-card {
   background: var(--white);
   border: 1px solid var(--border-color);
@@ -963,10 +972,21 @@ ul {
   }
 }
 
-@media (max-width: 768px) {
-  .desktop-only {
-    display: none;
+@media (max-width: 960px) {
+  .dept-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
+
+  .dept-grid .dept-card {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .dept-grid {
+    grid-template-columns: 1fr;
+  }
+}
 
   .mobile-only {
     display: inline-flex;
