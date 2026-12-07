@@ -69,9 +69,9 @@ ul {
 /* Dãn rộng container để thoáng hơn trên màn hình lớn */
 .container {
   width: 100%;
-  max-width: 1360px;
+  max-width: 1520px;
   margin: 0 auto;
-  padding: 0 36px;
+  padding: 0 56px;
 }
 
 .text-center {
@@ -86,7 +86,7 @@ ul {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 13px 26px;
+  padding: 13px 28px;
   border-radius: var(--radius-sm);
   font-weight: 600;
   font-size: 0.95rem;
@@ -96,7 +96,7 @@ ul {
 }
 
 .btn-sm {
-  padding: 9px 18px;
+  padding: 9px 20px;
   font-size: 0.88rem;
 }
 
@@ -159,11 +159,11 @@ ul {
 }
 
 .nav-wrapper {
-  height: 76px;
+  height: 78px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 24px;
+  gap: 32px;
 }
 
 .brand {
@@ -240,7 +240,7 @@ ul {
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 40px;
 }
 
 .nav-link {
@@ -283,7 +283,7 @@ ul {
   width: 100%;
   background: linear-gradient(135deg, var(--green-900) 0%, var(--green-800) 65%, #146c45 100%);
   color: var(--white);
-  padding: 88px 0 96px;
+  padding: 96px 0 108px;
   overflow: hidden;
 }
 
@@ -299,7 +299,7 @@ ul {
   position: relative;
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
-  gap: 56px;
+  gap: 72px;
   align-items: center;
 }
 
@@ -313,7 +313,7 @@ ul {
   border-radius: 999px;
   font-size: 0.85rem;
   font-weight: 500;
-  margin-bottom: 22px;
+  margin-bottom: 24px;
 }
 
 .pill-tag .dot {
@@ -324,22 +324,22 @@ ul {
 }
 
 .hero h1 {
-  font-size: clamp(2.1rem, 3.8vw, 3.15rem);
+  font-size: clamp(2.15rem, 3.8vw, 3.2rem);
   font-weight: 800;
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 .hero-desc {
-  font-size: 1.06rem;
+  font-size: 1.08rem;
   color: rgba(255, 255, 255, 0.88);
-  margin-bottom: 32px;
-  max-width: 640px;
+  margin-bottom: 36px;
+  max-width: 680px;
 }
 
 .hero-cta {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 18px;
 }
 
 /* Countdown Card */
@@ -347,7 +347,7 @@ ul {
   background: var(--white);
   color: var(--text-dark);
   border-radius: var(--radius-lg);
-  padding: 32px;
+  padding: 36px;
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
 }
 
@@ -364,7 +364,7 @@ ul {
 }
 
 .countdown-card h2 {
-  font-size: 1.4rem;
+  font-size: 1.42rem;
   color: var(--green-900);
   margin-bottom: 8px;
 }
@@ -372,14 +372,14 @@ ul {
 .event-meta {
   font-size: 0.88rem;
   color: var(--text-muted);
-  margin-bottom: 22px;
+  margin-bottom: 24px;
 }
 
 .countdown-boxes {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin-bottom: 18px;
+  gap: 14px;
+  margin-bottom: 20px;
 }
 
 .time-box {
@@ -393,7 +393,7 @@ ul {
 .time-box span {
   display: block;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 1.7rem;
+  font-size: 1.75rem;
   font-weight: 800;
   color: var(--green-800);
   line-height: 1.1;
@@ -408,7 +408,7 @@ ul {
 .countdown-note {
   font-size: 0.88rem;
   color: var(--text-muted);
-  margin-bottom: 20px;
+  margin-bottom: 22px;
 }
 
 /* =========================================================
@@ -416,7 +416,7 @@ ul {
    ========================================================= */
 .section {
   width: 100%;
-  padding: 92px 0;
+  padding: 104px 0;
 }
 
 .section-soft {
@@ -424,8 +424,8 @@ ul {
 }
 
 .section-header {
-  max-width: 760px;
-  margin: 0 auto 52px;
+  max-width: 820px;
+  margin: 0 auto 56px;
 }
 
 .section-eyebrow {
@@ -439,14 +439,14 @@ ul {
 }
 
 .section-title {
-  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
   color: var(--green-900);
   margin-bottom: 12px;
 }
 
 .section-subtitle {
   color: var(--text-muted);
-  font-size: 1.02rem;
+  font-size: 1.03rem;
 }
 
 .section-subtitle--single {
@@ -460,19 +460,19 @@ ul {
 .about-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  gap: 60px;
+  gap: 72px;
   align-items: center;
 }
 
 .about-text p {
   color: var(--text-muted);
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 
 .check-list {
-  margin-top: 22px;
+  margin-top: 24px;
   display: grid;
-  gap: 14px;
+  gap: 16px;
 }
 
 .check-list li {
@@ -501,14 +501,14 @@ ul {
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
+  gap: 28px;
 }
 
 .stat-card {
   background: var(--green-50);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
-  padding: 28px 24px;
+  padding: 32px 26px;
   transition: var(--transition);
 }
 
@@ -526,7 +526,7 @@ ul {
 .stat-card strong {
   display: block;
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-size: 2.1rem;
+  font-size: 2.15rem;
   font-weight: 800;
   color: var(--green-800);
   margin-bottom: 6px;
@@ -550,9 +550,9 @@ ul {
    ========================================================= */
 .timeline {
   position: relative;
-  max-width: 960px;
+  max-width: 1040px;
   margin: 0 auto;
-  padding-left: 36px;
+  padding-left: 40px;
 }
 
 .timeline::before {
@@ -567,7 +567,7 @@ ul {
 
 .timeline-item {
   position: relative;
-  margin-bottom: 32px;
+  margin-bottom: 36px;
 }
 
 .timeline-item:last-child {
@@ -576,8 +576,8 @@ ul {
 
 .timeline-dot {
   position: absolute;
-  left: -36px;
-  top: 24px;
+  left: -40px;
+  top: 26px;
   width: 21px;
   height: 21px;
   border-radius: 50%;
@@ -595,7 +595,7 @@ ul {
   background: var(--white);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
-  padding: 24px 28px;
+  padding: 26px 32px;
   box-shadow: var(--shadow-sm);
 }
 
@@ -611,7 +611,7 @@ ul {
 }
 
 .timeline-content h3 {
-  font-size: 1.18rem;
+  font-size: 1.2rem;
   color: var(--green-900);
   margin-bottom: 8px;
 }
@@ -628,12 +628,12 @@ ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 14px;
-  margin-bottom: 42px;
+  gap: 16px;
+  margin-bottom: 46px;
 }
 
 .filter-btn {
-  padding: 10px 20px;
+  padding: 10px 22px;
   border-radius: 999px;
   border: 1px solid var(--border-color);
   background: var(--white);
@@ -658,7 +658,7 @@ ul {
 .cards-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
+  gap: 34px;
 }
 
 .activity-card {
@@ -677,10 +677,10 @@ ul {
 }
 
 .activity-thumb {
-  height: 165px;
+  height: 170px;
   background: linear-gradient(135deg, var(--green-800), #1a7a4f);
   color: var(--white);
-  padding: 22px;
+  padding: 24px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -700,7 +700,7 @@ ul {
 }
 
 .activity-body {
-  padding: 24px;
+  padding: 26px;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -747,17 +747,17 @@ ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 28px;
+  gap: 34px;
 }
 
 .dept-card {
-  flex: 0 0 calc((100% - 56px) / 3);
-  max-width: calc((100% - 56px) / 3);
+  flex: 0 0 calc((100% - 68px) / 3);
+  max-width: calc((100% - 68px) / 3);
   width: 100%;
   background: var(--white);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
-  padding: 28px 24px;
+  padding: 32px 28px;
   transition: var(--transition);
 }
 
@@ -767,18 +767,18 @@ ul {
 }
 
 .dept-icon {
-  width: 50px;
-  height: 50px;
+  width: 52px;
+  height: 52px;
   border-radius: 12px;
   background: var(--green-100);
   display: grid;
   place-items: center;
   font-size: 1.45rem;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 
 .dept-card h3 {
-  font-size: 1.12rem;
+  font-size: 1.14rem;
   color: var(--green-900);
   margin-bottom: 10px;
 }
@@ -797,24 +797,24 @@ ul {
   max-width: 100%;
   background: var(--green-800);
   color: var(--white);
-  padding: 52px 0;
+  padding: 60px 0;
 }
 
 .cta-box {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 32px;
+  gap: 48px;
 }
 
 .cta-box h2 {
-  font-size: 1.75rem;
+  font-size: 1.8rem;
   margin-bottom: 8px;
 }
 
 .cta-box p {
   color: rgba(255, 255, 255, 0.88);
-  font-size: 0.98rem;
+  font-size: 1rem;
 }
 
 .footer {
@@ -823,14 +823,14 @@ ul {
   max-width: 100%;
   background: var(--green-900);
   color: rgba(255, 255, 255, 0.84);
-  padding-top: 68px;
+  padding-top: 76px;
 }
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 0.9fr 1.2fr;
-  gap: 56px;
-  padding-bottom: 52px;
+  grid-template-columns: 1.5fr 1fr 1.3fr;
+  gap: 84px;
+  padding-bottom: 60px;
 }
 
 .footer-brand .brand-text strong {
@@ -842,10 +842,10 @@ ul {
 }
 
 .footer-about {
-  margin-top: 18px;
-  font-size: 0.93rem;
-  line-height: 1.7;
-  max-width: 420px;
+  margin-top: 20px;
+  font-size: 0.94rem;
+  line-height: 1.75;
+  max-width: 440px;
 }
 
 .contact-list a {
@@ -859,16 +859,16 @@ ul {
 
 .footer-col h4 {
   color: var(--white);
-  font-size: 1.02rem;
-  margin-bottom: 18px;
-  padding-bottom: 8px;
+  font-size: 1.04rem;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .footer-col ul {
   display: grid;
-  gap: 13px;
-  font-size: 0.93rem;
+  gap: 14px;
+  font-size: 0.94rem;
 }
 
 .footer-col a:hover {
@@ -880,7 +880,7 @@ ul {
   width: 100%;
   max-width: 100%;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
-  padding: 20px 0;
+  padding: 22px 0;
   font-size: 0.86rem;
   text-align: center;
 }
@@ -963,6 +963,16 @@ ul {
 /* =========================================================
    RESPONSIVE (TABLET & MOBILE)
    ========================================================= */
+@media (max-width: 1200px) {
+  .container {
+    padding: 0 36px;
+  }
+
+  .footer-grid {
+    gap: 48px;
+  }
+}
+
 @media (max-width: 1024px) {
   .container {
     padding: 0 24px;
@@ -971,22 +981,22 @@ ul {
   .hero-grid,
   .about-grid {
     grid-template-columns: 1fr;
-    gap: 36px;
+    gap: 40px;
   }
 
   .cards-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 22px;
+    gap: 24px;
   }
 
   .dept-card {
-    flex: 0 0 calc((100% - 22px) / 2);
-    max-width: calc((100% - 22px) / 2);
+    flex: 0 0 calc((100% - 24px) / 2);
+    max-width: calc((100% - 24px) / 2);
   }
 
   .footer-grid {
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 36px;
   }
 }
 
@@ -1002,7 +1012,7 @@ ul {
   }
 
   .section {
-    padding: 68px 0;
+    padding: 72px 0;
   }
 
   .desktop-only {
@@ -1019,7 +1029,7 @@ ul {
 
   .nav-menu {
     position: absolute;
-    top: 76px;
+    top: 78px;
     left: 0;
     right: 0;
     background: var(--white);
