@@ -740,42 +740,20 @@ ul {
    6. DEPARTMENTS
    ========================================================= */
 .dept-grid {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 20px;
 }
 
-/* Hàng trên: 3 thẻ */
-.dept-grid .dept-card:nth-child(1) {
-  grid-column: 1 / span 2;
-}
-.dept-grid .dept-card:nth-child(2) {
-  grid-column: 3 / span 2;
-}
-.dept-grid .dept-card:nth-child(3) {
-  grid-column: 5 / span 2;
-}
-
-/* Hàng dưới: 2 thẻ nằm chính giữa (từ cột 2 đến hết cột 5) */
-.dept-grid .dept-card:nth-child(4) {
-  grid-column: 2 / span 2;
-}
-.dept-grid .dept-card:nth-child(5) {
-  grid-column: 4 / span 2;
-}
-
 .dept-card {
+  flex: 0 0 calc((100% - 40px) / 3); /* 3 thẻ/hàng trên màn hình lớn, trừ 2 khoảng gap 20px */
+  max-width: calc((100% - 40px) / 3);
   background: var(--white);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
   padding: 26px 22px;
   transition: var(--transition);
-}
-
-.dept-card:hover {
-  border-color: var(--green-700);
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-sm);
 }
 
 .dept-icon {
@@ -963,37 +941,16 @@ ul {
    RESPONSIVE (TABLET & MOBILE)
    ========================================================= */
 @media (max-width: 960px) {
-  .hero-grid,
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .cards-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .dept-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-}
-
-@media (max-width: 960px) {
-  .dept-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .dept-grid .dept-card {
-    grid-column: auto;
+  .dept-card {
+    flex: 0 0 calc((100% - 20px) / 2);
+    max-width: calc((100% - 20px) / 2);
   }
 }
 
 @media (max-width: 768px) {
-  .dept-grid {
-    grid-template-columns: 1fr;
+  .dept-card {
+    flex: 0 0 100%;
+    max-width: 100%;
   }
 }
 
