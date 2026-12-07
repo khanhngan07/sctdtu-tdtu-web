@@ -189,12 +189,12 @@ ul {
 
 .navbar .brand .brand-extra-logo,
 .navbar .brand img:not(.logo-circle img) {
-  height: 28px;
+  height: 40px;
   width: auto;
-  max-width: 84px;
-  padding: 3px 6px;
+  max-width: 112px;
+  padding: 4px 10px;
   background: var(--white);
-  border-radius: 6px;
+  border-radius: 9px;
   object-fit: contain;
   display: block;
   flex-shrink: 0;
