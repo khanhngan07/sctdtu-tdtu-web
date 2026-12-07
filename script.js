@@ -1,5 +1,5 @@
 /* =========================================================
-   1. CẤU HÌNH NHANH CHO BAN TRUYỀN THÔNG SC TDTU
+1. CẤU HÌNH NHANH CHO BAN TRUYỀN THÔNG SC TDTU
    (Chỉ cần sửa link và ngày sự kiện tại đây)
    ========================================================= */
 const CONFIG = {
@@ -11,7 +11,7 @@ const CONFIG = {
 };
 
 /* =========================================================
-   2. DỮ LIỆU HOẠT ĐỘNG & DỰ ÁN
+2. DỮ LIỆU HOẠT ĐỘNG & DỰ ÁN
    (Thêm/sửa bài viết mới trực tiếp trong mảng này)
    ========================================================= */
 const ACTIVITIES_DATA = [
@@ -52,7 +52,7 @@ const ACTIVITIES_DATA = [
     icon: "🌟",
     date: "Tháng 11/2026",
     title: "Chào đón Tân thành viên Gen 10",
-    summary: "Hành trình tuyển chọn và đào tạo thế hệ Gen 10 gia nhập 4 ban chuyên môn: Truyền thông, Sự kiện, Đối ngoại và Nhân sự.",
+    summary: "Hành trình tuyển chọn và đào tạo thế hệ Gen 10 gia nhập 5 ban chuyên môn: Truyền thông, Phát triển dự án, Công nghệ thông tin, Đối ngoại và Nhân sự.",
     detail: "Các tân binh Gen 10 được tham gia buổi định hướng văn hóa CLB, làm quen với quy trình vận hành sự kiện thực tế tại TDTU và đồng hành cùng Ban Chủ nhiệm nhiệm kỳ 2026–2027."
   },
   {
@@ -78,7 +78,7 @@ const ACTIVITIES_DATA = [
 ];
 
 /* =========================================================
-   3. KHỞI TẠO KHI TRANG TẢI XONG
+3. KHỞI TẠO KHI TRANG TẢI XONG
    ========================================================= */
 document.addEventListener("DOMContentLoaded", () => {
   applyGoogleFormLinks();
@@ -123,6 +123,8 @@ function initCountdown() {
   const minutesEl = document.getElementById("minutes");
   const secondsEl = document.getElementById("seconds");
   const statusEl = document.getElementById("countdownStatus");
+
+  if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
 
   const targetTime = new Date(CONFIG.eventDate).getTime();
 
@@ -223,10 +225,10 @@ function initModal() {
     const item = ACTIVITIES_DATA.find((act) => act.id === id);
     if (!item) return;
 
-    modalCategory.textContent = item.categoryLabel;
-    modalTitle.textContent = item.title;
-    modalDate.textContent = `📅 Thời gian: ${item.date}`;
-    modalDesc.textContent = item.detail;
+    if (modalCategory) modalCategory.textContent = item.categoryLabel;
+    if (modalTitle) modalTitle.textContent = item.title;
+    if (modalDate) modalDate.textContent = `📅 Thời gian: ${item.date}`;
+    if (modalDesc) modalDesc.textContent = item.detail;
 
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
@@ -237,8 +239,8 @@ function initModal() {
     modal.setAttribute("aria-hidden", "true");
   }
 
-  modalClose.addEventListener("click", closeModal);
-  modalCloseBtn.addEventListener("click", closeModal);
+  if (modalClose) modalClose.addEventListener("click", closeModal);
+  if (modalCloseBtn) modalCloseBtn.addEventListener("click", closeModal);
   modal.addEventListener("click", (e) => {
     if (e.target === modal) closeModal();
   });
