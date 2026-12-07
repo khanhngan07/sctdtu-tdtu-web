@@ -436,6 +436,11 @@ ul {
   font-size: 1rem;
 }
 
+.section-subtitle--single {
+  max-width: none;
+  white-space: nowrap;
+}
+
 /* =========================================================
 3. ABOUT & STATS
    ========================================================= */
@@ -952,6 +957,12 @@ ul {
   .desktop-only {
     display: none;
   }
+
+   @media (max-width: 820px) {
+  .section-subtitle--single {
+    white-space: normal;
+  }
+}
 
   .mobile-only {
     display: inline-flex;
