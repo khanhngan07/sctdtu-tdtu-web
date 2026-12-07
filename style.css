@@ -747,8 +747,9 @@ ul {
 }
 
 .dept-card {
-  flex: 0 0 calc((100% - 40px) / 3); /* 3 thẻ/hàng trên màn hình lớn, trừ 2 khoảng gap 20px */
+  flex: 0 0 calc((100% - 40px) / 3);
   max-width: calc((100% - 40px) / 3);
+  width: 100%;
   background: var(--white);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
@@ -777,6 +778,7 @@ ul {
   font-size: 0.9rem;
   color: var(--text-muted);
 }
+
 
 /* =========================================================
    7. CTA & FOOTER
@@ -941,18 +943,30 @@ ul {
    RESPONSIVE (TABLET & MOBILE)
    ========================================================= */
 @media (max-width: 960px) {
+  .hero-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .dept-card {
     flex: 0 0 calc((100% - 20px) / 2);
     max-width: calc((100% - 20px) / 2);
   }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
 }
 
 @media (max-width: 768px) {
-  .dept-card {
-    flex: 0 0 100%;
-    max-width: 100%;
+  .desktop-only {
+    display: none;
   }
-}
 
   .mobile-only {
     display: inline-flex;
@@ -981,9 +995,13 @@ ul {
     display: flex;
   }
 
-  .cards-grid,
-  .dept-grid {
+  .cards-grid {
     grid-template-columns: 1fr;
+  }
+
+  .dept-card {
+    flex: 0 0 100%;
+    max-width: 100%;
   }
 
   .cta-box {
