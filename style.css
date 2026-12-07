@@ -833,6 +833,15 @@ ul {
   max-width: 360px;
 }
 
+.contact-list a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-list a:hover {
+  color: var(--gold-500);
+}
+
 .footer-col h4 {
   color: var(--white);
   font-size: 1rem;
