@@ -166,61 +166,49 @@ ul {
 }
 
 /* =========================================================
-   ÉP KÍCH THƯỚC LOGO TDTU TRÊN HEADER & FOOTER
+1. NAVBAR & LOGO TDTU
    ========================================================= */
-.navbar .brand {
-  height: auto;
-  min-height: 62px;
-  padding: 7px 14px;
-  gap: 12px;
-  flex-shrink: 0;
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-color);
 }
 
-.navbar .brand .logo-circle {
-  width: 42px;
-  height: 42px;
-  padding: 3px;
-}
-
-.navbar .brand .brand-text strong,
-.navbar .brand .brand-text small {
-  white-space: nowrap;
-}
-
-.navbar .brand .brand-extra-logo,
-.navbar .brand img:not(.logo-circle img) {
-  height: 46px;
-  width: auto;
-  max-width: 136px;
-  padding: 4px 10px;
-  background: var(--white);
-  border-radius: 9px;
-  object-fit: contain;
-  display: block;
-  flex-shrink: 0;
+.nav-wrapper {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
   gap: 12px;
+  min-height: 64px;
   padding: 6px 14px;
   background-color: var(--green-800);
-  border-radius: 12px;
+  border-radius: 14px;
+  flex-shrink: 0;
 }
 
 .logo-circle {
-  width: 46px;
-  height: 46px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
-  background-color: #ffffff;
+  background-color: var(--white);
   border: 2px solid var(--gold-500);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
   overflow: hidden;
-  padding: 4px;
+  padding: 3px;
 }
 
 .logo-circle img {
@@ -233,37 +221,34 @@ ul {
 .brand .brand-text strong {
   display: block;
   font-size: 1.02rem;
-  color: #ffffff;
+  color: var(--white);
+  white-space: nowrap;
 }
 
 .brand .brand-text small {
   display: block;
   font-size: 0.74rem;
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(255, 255, 255, 0.88);
+  white-space: nowrap;
 }
 
-.brand-extra-logo {
-  height: 40px;
-  padding: 4px 8px;
-  background: var(--white);
-  border-radius: 8px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.brand-extra-logo img {
-  height: 100%;
+.brand-extra-logo,
+.navbar .brand img:not(.logo-circle img) {
+  height: 50px;
   width: auto;
+  max-width: 150px;
+  padding: 3px 8px;
+  background: var(--white);
+  border-radius: 9px;
   object-fit: contain;
   display: block;
+  flex-shrink: 0;
 }
 
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 34px;
+  gap: 28px;
 }
 
 .nav-link {
@@ -271,6 +256,7 @@ ul {
   font-weight: 500;
   color: var(--text-dark);
   transition: color 0.2s;
+  white-space: nowrap;
 }
 
 .nav-link:hover {
@@ -1008,7 +994,7 @@ ul {
   align-items: center;
   justify-content: center;
   width: fit-content;
-  max-width: 240px;
+  max-width: 250px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
 }
 
@@ -1016,7 +1002,7 @@ ul {
   display: block;
   width: auto;
   max-width: 100%;
-  height: 46px;
+  height: 50px;
   object-fit: contain;
 }
 
