@@ -986,7 +986,6 @@ ul {
   .dept-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-
   .dept-grid .dept-card {
     grid-column: auto;
   }
