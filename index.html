@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLB Khởi nghiệp SC TDTU | Trường Đại học Tôn Đức Thắng</title>
+  <meta name="description" content="Trang thông tin chính thức của Câu lạc bộ Khởi nghiệp SC TDTU - Trường Đại học Tôn Đức Thắng. Kết nối đam mê, ươm mầm ý tưởng khởi nghiệp sinh viên." />
+  
+  <!-- Google Fonts chuẩn tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= 1. HEADER / NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+  <div class="container nav-wrapper">
+    <a href="#hero" class="brand">
+      <span class="logo-circle">
+        <img src="c:\Users\PC\Downloads\Logo.png" alt="Logo CLB Khởi nghiệp SC TDTU" />
+      </span>
+      <div class="brand-text">
+        <strong>SC TDTU</strong>
+        <small>CLB Khởi nghiệp ĐH Tôn Đức Thắng</small>
+      </div>
+    </a>
+
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">Giới thiệu</a>
+        <a href="#timeline" class="nav-link">Hành trình 10 năm</a>
+        <a href="#activities" class="nav-link">Hoạt động & Dự án</a>
+        <a href="#departments" class="nav-link">Cơ cấu CLB</a>
+        <a href="#contact" class="nav-link">Liên hệ</a>
+        <a href="#" class="btn btn-primary btn-sm js-form-link mobile-only" target="_blank" rel="noopener">
+          Đăng ký tham gia
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-primary btn-sm js-form-link desktop-only" target="_blank" rel="noopener">
+          Đăng ký tham gia
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= 2. HERO & COUNTDOWN ================= -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="pill-tag">
+          <span class="dot"></span>
+          Chào đón Gen 10 & Kỷ niệm 10 năm thành lập
+        </div>
+        <h1>Khơi nguồn ý tưởng — Kiến tạo giá trị khởi nghiệp sinh viên</h1>
+        <p class="hero-desc">
+          <strong>SC TDTU</strong> là môi trường năng động trực thuộc Trường Đại học Tôn Đức Thắng, nơi kết nối những sinh viên dám nghĩ, dám làm, cùng nhau học hỏi tư duy kinh doanh và hiện thực hóa các dự án khởi nghiệp thực tế.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#" class="btn btn-gold js-form-link" target="_blank" rel="noopener">
+            Đăng ký sự kiện / Tuyển thành viên
+          </a>
+          <a href="#activities" class="btn btn-outline-light">
+            Khám phá hoạt động
+          </a>
+        </div>
+      </div>
+
+      <!-- Thẻ đếm ngược sự kiện nổi bật -->
+      <div class="countdown-card">
+        <div class="event-badge">SỰ KIỆN TRỌNG ĐIỂM</div>
+        <h2>Sinh nhật 10 năm CLB Khởi nghiệp SC TDTU</h2>
+        <p class="event-meta">
+          📅 19/12/2026 &nbsp;|&nbsp; 📍 Trường Đại học Tôn Đức Thắng
+        </p>
+
+        <div class="countdown-boxes" id="countdown">
+          <div class="time-box">
+            <span id="days">00</span>
+            <small>Ngày</small>
+          </div>
+          <div class="time-box">
+            <span id="hours">00</span>
+            <small>Giờ</small>
+          </div>
+          <div class="time-box">
+            <span id="minutes">00</span>
+            <small>Phút</small>
+          </div>
+          <div class="time-box">
+            <span id="seconds">00</span>
+            <small>Giây</small>
+          </div>
+        </div>
+
+        <p class="countdown-note" id="countdownStatus">
+          Cùng hội ngộ các thế hệ BCN, cựu thành viên và Gen 10 trong cột mốc một thập kỷ!
+        </p>
+
+        <a href="#" class="btn btn-primary btn-block js-form-link" target="_blank" rel="noopener">
+          Xác nhận tham dự qua Google Form →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3. VỀ CHÚNG TÔI & THỐNG KÊ ================= -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-eyebrow">VỀ SC TDTU</span>
+          <h2 class="section-title">Cộng đồng khởi nghiệp thực chiến dành cho sinh viên TDTU</h2>
+          <p>
+            Được thành lập từ năm 2016, Câu lạc bộ Khởi nghiệp SC TDTU đóng vai trò cầu nối giữa sinh viên với hệ sinh thái khởi nghiệp, doanh nhân và các cuộc thi học thuật uy tín.
+          </p>
+          <p>
+            Tại SC, mỗi thành viên không chỉ được trang bị kiến thức về mô hình kinh doanh, truyền thông, tổ chức sự kiện mà còn được rèn luyện bản lĩnh làm việc nhóm và tích lũy điểm rèn luyện qua các hoạt động ý nghĩa.
+          </p>
+
+          <ul class="check-list">
+            <li>Ươm mầm ý tưởng và cố vấn dự án khởi nghiệp sinh viên</li>
+            <li>Tổ chức workshop kỹ năng, talkshow cùng diễn giả & doanh nhân</li>
+            <li>Môi trường gắn kết, kỷ luật và phát triển toàn diện qua 10 thế hệ</li>
+          </ul>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <strong>10+</strong>
+            <span>Năm hình thành & phát triển</span>
+          </div>
+          <div class="stat-card highlight">
+            <strong>Gen 10</strong>
+            <span>Thế hệ tiếp nối nhiệt huyết 2026</span>
+          </div>
+          <div class="stat-card">
+            <strong>50+</strong>
+            <span>Workshop, Talkshow & Cuộc thi</span>
+          </div>
+          <div class="stat-card">
+            <strong>1.000+</strong>
+            <span>Sinh viên tham gia & kết nối</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. TIMELINE HÀNH TRÌNH 10 NĂM ================= -->
+  <section class="section section-soft" id="timeline">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-eyebrow">DẤU ẤN THỜI GIAN</span>
+        <h2 class="section-title">Hành trình một thập kỷ SC TDTU</h2>
+        <p class="section-subtitle">
+          Từ những viên gạch đầu tiên đến cột mốc chào đón Gen 10 đầy tự hào.
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2016 – 2018</span>
+            <h3>Đặt nền móng cộng đồng khởi nghiệp</h3>
+            <p>Thành lập CLB Khởi nghiệp SC TDTU, quy tụ những sinh viên tiên phong yêu thích kinh doanh và đổi mới sáng tạo tại cơ sở Tân Phong.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2019 – 2022</span>
+            <h3>Mở rộng quy mô & Chuỗi cuộc thi học thuật</h3>
+            <p>Tổ chức thành công nhiều sân chơi ý tưởng khởi nghiệp, hội thảo chuyên đề cùng các mentor doanh nghiệp, khẳng định dấu ấn trong cộng đồng sinh viên TDTU.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2023 – 2025</span>
+            <h3>Chuyên nghiệp hóa 4 Ban chuyên môn</h3>
+            <p>Hoàn thiện bộ máy Truyền thông, Sự kiện, Nhân sự và Đối ngoại; nâng cao chất lượng các chương trình trải nghiệm thực tế và gắn kết nội bộ.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item active">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">Năm 2026</span>
+            <h3>Chào đón Gen 10 & Kỷ niệm Sinh nhật 10 năm</h3>
+            <p>Ra mắt Ban Chủ nhiệm nhiệm kỳ 2026–2027, chào đón thế hệ Gen 10 và hướng tới đêm Gala Sinh nhật 10 năm vào ngày 19/12/2026.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. HOẠT ĐỘNG & DỰ ÁN (CÓ BỘ LỌC) ================= -->
+  <section class="section" id="activities">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-eyebrow">HOẠT ĐỘNG NỔI BẬT</span>
+        <h2 class="section-title">Sự kiện, Cuộc thi & Dự án tại SC</h2>
+        <p class="section-subtitle">
+          Chọn danh mục bên dưới để xem các hoạt động tiêu biểu của CLB.
+        </p>
+      </div>
+
+      <!-- Thanh lọc JS -->
+      <div class="filter-bar" role="tablist">
+        <button class="filter-btn active" data-filter="all">Tất cả</button>
+        <button class="filter-btn" data-filter="competition">Cuộc thi Khởi nghiệp</button>
+        <button class="filter-btn" data-filter="workshop">Workshop & Talkshow</button>
+        <button class="filter-btn" data-filter="internal">Gắn kết nội bộ</button>
+      </div>
+
+      <!-- Danh sách thẻ hoạt động (Render tự động từ script.js để dễ thêm/sửa) -->
+      <div class="cards-grid" id="activitiesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= 6. CƠ CẤU CLB & BAN CHỦ NHIỆM ================= -->
+  <section class="section section-soft" id="departments">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-eyebrow">TỔ CHỨC & NHÂN SỰ</span>
+        <h2 class="section-title">Các Ban chuyên môn SC TDTU</h2>
+        <p class="section-subtitle">
+          Sự phối hợp nhịp nhàng giữa Ban Chủ nhiệm và 4 ban chuyên môn tạo nên sức mạnh của SC.
+        </p>
+      </div>
+
+      <div class="dept-grid">
+        <div class="dept-card">
+          <div class="dept-icon">📣</div>
+          <h3>Ban Truyền thông</h3>
+          <p>Xây dựng hình ảnh thương hiệu SC TDTU, thiết kế ấn phẩm, sản xuất nội dung fanpage, video sự kiện và lan tỏa tinh thần khởi nghiệp đến sinh viên.</p>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon">🎯</div>
+          <h3>Ban Sự kiện</h3>
+          <p>Lên ý tưởng kịch bản, điều phối hậu cần, vận hành sân khấu và đảm bảo trải nghiệm trọn vẹn cho các cuộc thi, workshop và đêm Gala.</p>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon">🤝</div>
+          <h3>Ban Đối ngoại</h3>
+          <p>Kết nối nhà tài trợ, diễn giả, mentor doanh nghiệp và mở rộng hợp tác với các CLB, đội nhóm trong và ngoài Trường ĐH Tôn Đức Thắng.</p>
+        </div>
+
+        <div class="dept-card">
+          <div class="dept-icon">🌱</div>
+          <h3>Ban Nhân sự</h3>
+          <p>Quản lý thành viên, tổ chức tuyển chọn thế hệ mới, theo dõi hoạt động nội bộ và duy trì văn hóa gắn kết đại gia đình SC.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 7. CTA BANNER & FOOTER ================= -->
+  <section class="cta-banner">
+    <div class="container cta-box">
+      <div>
+        <h2>Sẵn sàng đồng hành cùng SC TDTU?</h2>
+        <p>Đăng ký tham gia sự kiện hoặc để lại thông tin để không bỏ lỡ các hoạt động mới nhất của CLB.</p>
+      </div>
+      <a href="#" class="btn btn-gold js-form-link" target="_blank" rel="noopener">
+        Mở Form Đăng Ký Ngay
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand footer-brand">
+        <span class="logo-circle">
+          <img src="c:\Users\PC\Downloads\Logo.png" alt="Logo CLB Khởi nghiệp SC TDTU" />
+        </span>
+        <div class="brand-text">
+          <strong>CLB Khởi nghiệp SC TDTU</strong>
+          <small>Trường Đại học Tôn Đức Thắng</small>
+        </div>
+      </div>
+        <p class="footer-about">
+          Nơi kết nối đam mê kinh doanh, rèn luyện kỹ năng thực chiến và đồng hành cùng sinh viên TDTU trên hành trình khởi nghiệp.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Điều hướng nhanh</h4>
+        <ul>
+          <li><a href="#about">Về chúng tôi</a></li>
+          <li><a href="#timeline">Hành trình 10 năm</a></li>
+          <li><a href="#activities">Hoạt động & Dự án</a></li>
+          <li><a href="#departments">Cơ cấu các Ban</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Thông tin liên hệ</h4>
+        <ul class="contact-list">
+          <li>📍 19 Nguyễn Hữu Thọ, P. Tân Hưng, TP. HCM (ĐH Tôn Đức Thắng)</li>
+          <li>📧 clbkhoinghiepsc.tdtu@gmail.com</li>
+          <li>🌐 Fanpage: CLB Khởi nghiệp SC - TDTU</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 CLB Khởi nghiệp SC TDTU. Thiết kế & phát triển bởi Ban Truyền thông SC TDTU.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL XEM CHI TIẾT HOẠT ĐỘNG ================= -->
+  <div class="modal-backdrop" id="activityModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Đóng">&times;</button>
+      <span class="modal-category" id="modalCategory">Danh mục</span>
+      <h3 id="modalTitle">Tiêu đề hoạt động</h3>
+      <p class="modal-date" id="modalDate">Thời gian</p>
+      <div class="modal-body" id="modalDesc"></div>
+      <div class="modal-footer">
+        <a href="#" class="btn btn-primary js-form-link" target="_blank" rel="noopener">
+          Đăng ký quan tâm / Tham gia
+        </a>
+        <button class="btn btn-outline-dark" id="modalCloseBtn">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
