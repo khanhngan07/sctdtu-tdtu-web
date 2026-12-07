@@ -24,19 +24,32 @@
   --transition: all 0.25s ease;
 }
 
-/* Sửa dấu - thành * */
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-html, body {
+html {
+  scroll-behavior: smooth;
   width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text-dark);
+  background-color: var(--white);
+  line-height: 1.65;
+  width: 100%;
+  max-width: 100%;
   min-height: 100vh;
   margin: 0;
   padding: 0;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 h1, h2, h3, h4, .brand-badge {
@@ -138,6 +151,7 @@ ul {
   position: sticky;
   top: 0;
   z-index: 1000;
+  width: 100%;
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border-color);
@@ -159,7 +173,6 @@ ul {
   border-radius: 12px;
 }
 
-/* Logo của CLB SC TDTU */
 .brand-logo {
   height: 42px;
   width: auto;
@@ -201,7 +214,6 @@ ul {
   color: rgba(255, 255, 255, 0.85);
 }
 
-/* Logo Footer */
 .footer-brand .logo-circle {
   width: 46px;
   height: 46px;
@@ -266,6 +278,7 @@ ul {
    ========================================================= */
 .hero {
   position: relative;
+  width: 100%;
   background: linear-gradient(135deg, var(--green-900) 0%, var(--green-800) 65%, #146c45 100%);
   color: var(--white);
   padding: 80px 0 90px;
@@ -400,6 +413,7 @@ ul {
    SECTIONS CHUNG
    ========================================================= */
 .section {
+  width: 100%;
   padding: 84px 0;
 }
 
@@ -768,29 +782,96 @@ ul {
 }
 
 /* =========================================================
-7. CTA & FOOTER (Full-width tới cuối trang & sát 2 bên)
+7. CTA & FOOTER (Full-width sát 2 bên & tới cuối trang)
    ========================================================= */
-.cta-banner,
-.footer {
-  width: 100vw;
-  position: relative;
-  left: 50%;
-  right: 50%;
-  margin-left: -50vw;
-  margin-right: -50vw;
-}
-
 .cta-banner {
+  display: block;
+  width: 100%;
+  max-width: 100%;
   background: var(--green-800);
   color: var(--white);
   padding: 46px 0;
 }
 
+.cta-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.cta-box h2 {
+  font-size: 1.65rem;
+  margin-bottom: 6px;
+}
+
+.cta-box p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
 .footer {
+  display: block;
+  width: 100%;
+  max-width: 100%;
   background: var(--green-900);
   color: rgba(255, 255, 255, 0.82);
   padding-top: 60px;
-  margin-bottom: 0;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 1.1fr;
+  gap: 40px;
+  padding-bottom: 44px;
+}
+
+.footer-brand .brand-text strong {
+  color: var(--white);
+}
+
+.footer-brand .brand-text small {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-about {
+  margin-top: 16px;
+  font-size: 0.92rem;
+  max-width: 360px;
+}
+
+.contact-list a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-list a:hover {
+  color: var(--gold-500);
+}
+
+.footer-col h4 {
+  color: var(--white);
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
+
+.footer-col ul {
+  display: grid;
+  gap: 10px;
+  font-size: 0.92rem;
+}
+
+.footer-col a:hover {
+  color: var(--gold-500);
+}
+
+.footer-bottom {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 18px 0;
+  font-size: 0.85rem;
+  text-align: center;
 }
 
 /* =========================================================
