@@ -169,9 +169,10 @@ ul {
    ÉP KÍCH THƯỚC LOGO TDTU TRÊN HEADER & FOOTER
    ========================================================= */
 .navbar .brand {
-  height: 54px;
-  padding: 5px 12px;
-  gap: 10px;
+  height: auto;
+  min-height: 58px;
+  padding: 7px 14px;
+  gap: 12px;
   flex-shrink: 0;
 }
 
